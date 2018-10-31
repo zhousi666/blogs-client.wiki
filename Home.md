@@ -1,10 +1,10 @@
 
 ## Welcome to the blogs-client wiki!
 
-###  Interface
+###  前后端实现
 - [前端](前端)      
 - [后端](后端)   
-###  Demand   
+###  需求  
 - [需求总档](需求总档)    
    
 
